@@ -38,6 +38,10 @@ The final model reduced MSE by 0.059 (5.9%) relative to the always-predict-mean 
 ### Unique characteristics of the test set:
 Test MSE was much higher than validation MSE for both the final and baseline models. Further investigation revealed distinct characteristics of the test set (a later period of the dataset, approximately 2015-2018). Compared to prior years, the test set had greater variance, lower recipe ratings on average, a substantial drop in review volume, and less active users coupled with greater proportion of cold-start users.
 
+<img src="https://raw.githubusercontent.com/tiffanydwinell/personalized-recipe-rating-prediction/main/figures/val_mse_by_user_history.svg" width="500">
+<img src="https://raw.githubusercontent.com/tiffanydwinell/personalized-recipe-rating-prediction/main/figures/cold_start_by_year.svg" width="800">
+<img src="https://raw.githubusercontent.com/tiffanydwinell/personalized-recipe-rating-prediction/main/figures/rating_by_user_status.svg" width="800">
+
 ## Interpretation
 Since the model only showed small gains over the bias-only model, user and recipe biases account for most of the model's improvement over the mean baseline.
 
